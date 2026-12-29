@@ -10,79 +10,27 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="釴生天天开心">
 <meta property="og:title" content="釴生天天开心">
-<meta property="og:description" content="欢迎来到价格页面，点击进入 GTA 菜单与 Lua 脚本。">
+<meta property="og:description" content="查看 GTA 菜单、Lua 脚本、RDR2 和 ROB RUN 的套餐与价格。">
 <meta property="og:image" content="https://yishen1145.dpdns.org/og.png">
 <meta property="og:url" content="https://yishen1145.dpdns.org/">
 <meta name="twitter:card" content="summary_large_image">
 
-<meta name="description" content="欢迎来到价格页面，点击进入 GTA 菜单与 Lua 脚本。">
-<style>
-  :root{
-    --bg1:#0b1e33; --bg2:#123b57; --ink:#eaf6ff; --dim:#9fc3da;
-    --accent:#5fd3f3; --card:rgba(255,255,255,.06); --line:rgba(255,255,255,.14);
-  }
-  *{box-sizing:border-box}
-  html,body{height:100%}
-  body{
-    margin:0; color:var(--ink);
-    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;
-    background:radial-gradient(1200px 600px at 20% -10%, #1d5c7d 0%, transparent 60%),
-               radial-gradient(900px 500px at 110% 110%, #14486b 0%, transparent 55%),
-               linear-gradient(160deg, var(--bg1), var(--bg2));
-    background-attachment:fixed;
-    display:flex; flex-direction:column; align-items:center; justify-content:center;
-    min-height:100dvh; padding:24px 18px; gap:22px;
-  }
-  .card{
-    width:100%; max-width:520px; text-align:center;
-    background:var(--card); border:1px solid var(--line); border-radius:24px;
-    padding:40px 26px 32px;
-    backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
-    box-shadow:0 24px 60px rgba(0,0,0,.35);
-    animation:rise .7s ease both;
-  }
-  @keyframes rise{from{opacity:0; transform:translateY(14px)} to{opacity:1; transform:none}}
-  .avatar{
-    width:96px; height:96px; margin:0 auto 18px; border-radius:50%;
-    display:grid; place-items:center; font-size:46px;
-    background:linear-gradient(145deg,#2a7f9e,#123248);
-    border:1px solid var(--line);
-    box-shadow:0 0 0 6px rgba(95,211,243,.08);
-    overflow:hidden;
-  }
-  .avatar img{width:100%; height:100%; object-fit:cover; display:block}
-  h1{margin:0 0 10px; font-size:28px; letter-spacing:.5px}
-  .tag{margin:0 auto 26px; max-width:380px; color:var(--dim); line-height:1.7; font-size:15px}
-  .links{display:flex; flex-wrap:wrap; gap:10px; justify-content:center}
-  .links a{
-    color:var(--ink); text-decoration:none; font-size:14px;
-    padding:10px 18px; border-radius:999px;
-    border:1px solid var(--line); background:rgba(255,255,255,.04);
-    transition:all .2s ease;
-    display:inline-flex; align-items:center; gap:8px;
-  }
-  .links a img{
-    width:20px; height:auto; border-radius:3px; display:block;
-  }
-  .links a:hover{background:var(--accent); color:#062033; border-color:transparent; transform:translateY(-2px)}
-  footer{color:var(--dim); font-size:12px; opacity:.7}
-  @media (prefers-reduced-motion:reduce){.card{animation:none} .links a{transition:none}}
-</style>
+<meta name="description" content="查看 GTA 菜单、Lua 脚本、RDR2 和 ROB RUN 的套餐与价格。">
+<link rel="canonical" href="https://yishen1145.dpdns.org/">
+<link rel="stylesheet" href="site.css">
+<script defer src="site.js"></script>
 </head>
-<body>
+<body class="home">
   <main class="card">
-    <!-- ↓↓↓ 换成你自己的：emoji 头像 / 名字 / 一句话 / 链接 ↓↓↓ -->
     <div class="avatar"><img src="avatar.webp" alt="头像" width="96" height="96"></div>
     <h1>釴生天天开心</h1>
-    <p class="tag">欢迎来到价格页面 点击下面文字查看详情</p>
-    <nav class="links">
-      <a href="gta.html"><img src="gtaicon.webp" alt="" width="20" height="18">GTA</a>
-      <a href="rdr2.html"><img src="rdricon.webp" alt="" width="20" height="20">RDR2</a>
-      <a href="robrun.html"><img src="robrunicon.webp" alt="" width="20" height="20">ROB RUN</a>
+    <p class="tag">选择游戏，查看套餐与价格</p>
+    <nav class="links" aria-label="选择游戏">
+      <a href="gta"><img src="gtaicon.webp" alt="" width="20" height="18">GTA</a>
+      <a href="rdr2"><img src="rdricon.webp" alt="" width="20" height="20">RDR2</a>
+      <a href="robrun"><img src="robrunicon.webp" alt="" width="20" height="20">ROB RUN</a>
     </nav>
-    <!-- ↑↑↑ 改到这里 ↑↑↑ -->
   </main>
-  <footer>© <span id="y"></span> Ciallo～(∠・ω< )⌒☆</footer>
-  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+  <footer>© <span id="y"></span> Ciallo～(∠・ω&lt; )⌒☆</footer>
 </body>
 </html>
